@@ -23,8 +23,16 @@ TO:
 ## [Cybersecurity vulnerability demo](https://github.com/RaihanSharif/Cyber_Security_base_2025_project1)
 A hands-on demo app implementing 5 of the OWASP Top 10 (2021) vulnerabilities — including issues like broken access control and injection flaws — each recreated intentionally to show how they work and how to fix them. Built for the University of Helsinki's Cyber Security Base course.
 
+Contains README detailing the flaws and their remediations.
+
 ## [File uploader](https://github.com/RaihanSharif/file-uploader)
 A Google Drive-style file storage app supporting file/folder uploads, organization into folders, and file management (rename, delete, download). Built to practice file handling, cloud storage integration, and building a real-world productivity-style UI.
+
+<img width="1282" height="276" alt="Screenshot 2026-08-28 at 13 05 17" src="https://github.com/user-attachments/assets/7cdafe13-4a38-46bd-9d94-6422cb9a182c" />
+<img width="1280" height="287" alt="Screenshot 2026-08-28 at 13 05 55" src="https://github.com/user-attachments/assets/f525e395-593a-4fa0-8096-f91617b7c761" />
+<img width="1278" height="352" alt="Screenshot 2026-08-28 at 13 11 07" src="https://github.com/user-attachments/assets/089a8bae-6add-4f31-bab7-769dcc68a828" />
+
+
 
 ## [Members only](https://github.com/RaihanSharif/members-only)
 A members-only message board with full user authentication (signup/login) and role-based access — regular users can post messages anonymously, while verified "members" can see who posted what. Built to practice session-based auth, authorization logic, and database relationships.

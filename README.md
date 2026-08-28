@@ -30,7 +30,9 @@ A Google Drive-style file storage app supporting file/folder uploads, organizati
 
 <img width="1282" height="276" alt="Screenshot 2026-08-28 at 13 05 17" src="https://github.com/user-attachments/assets/7cdafe13-4a38-46bd-9d94-6422cb9a182c" />
 <img width="1280" height="287" alt="Screenshot 2026-08-28 at 13 05 55" src="https://github.com/user-attachments/assets/f525e395-593a-4fa0-8096-f91617b7c761" />
-<img width="1278" height="352" alt="Screenshot 2026-08-28 at 13 11 07" src="https://github.com/user-attachments/assets/089a8bae-6add-4f31-bab7-769dcc68a828" />
+<img width="1281" height="227" alt="Screenshot 2026-08-28 at 13 17 40" src="https://github.com/user-attachments/assets/7b706459-efe5-4be6-a8b0-f0eec493a8f0" />
+<img width="1280" height="248" alt="Screenshot 2026-08-28 at 13 16 00" src="https://github.com/user-attachments/assets/844be847-3284-4c1e-9591-e00bee70b351" />
+
 
 
 

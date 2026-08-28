@@ -26,14 +26,12 @@ A hands-on demo app implementing 5 of the OWASP Top 10 (2021) vulnerabilities â€
 Contains README detailing the flaws and their remediations.
 
 ## [File uploader](https://github.com/RaihanSharif/file-uploader)
-A Google Drive-style file storage app supporting file/folder uploads, organization into folders, and file management (rename, delete, download). Built to practice file handling, cloud storage integration, and building a real-world productivity-style UI.
+A Google Drive-style file storage app supporting file/folder uploads, organization into folders, and file management (rename, delete, download). Uses Supabase to store files in the cloud, and PostgreSQL to store use accounts and file metadata.
 
 <img width="1282" height="276" alt="Screenshot 2026-08-28 at 13 05 17" src="https://github.com/user-attachments/assets/7cdafe13-4a38-46bd-9d94-6422cb9a182c" />
 <img width="1280" height="287" alt="Screenshot 2026-08-28 at 13 05 55" src="https://github.com/user-attachments/assets/f525e395-593a-4fa0-8096-f91617b7c761" />
 <img width="1281" height="227" alt="Screenshot 2026-08-28 at 13 17 40" src="https://github.com/user-attachments/assets/7b706459-efe5-4be6-a8b0-f0eec493a8f0" />
 <img width="1280" height="248" alt="Screenshot 2026-08-28 at 13 16 00" src="https://github.com/user-attachments/assets/844be847-3284-4c1e-9591-e00bee70b351" />
-
-
 
 
 ## [Members only](https://github.com/RaihanSharif/members-only)
@@ -42,6 +40,13 @@ A members-only message board with full user authentication (signup/login) and ro
 ## [Game inventory pp](https://github.com/RaihanSharif/game_inventory_app)
 
 A CRUD web app for managing a personal video game collection â€” add, edit, and remove titles, track details like platform/genre/completion status. Built as part of The Odin Project curriculum to practice full CRUD operations, form handling, and data persistence.
+
+<img width="1480" height="920" alt="Screenshot 2026-08-28 at 13 21 09" src="https://github.com/user-attachments/assets/7a67b73a-d983-46c0-bbee-ef6b29c04d64" />
+<img width="1478" height="816" alt="Screenshot 2026-08-28 at 13 22 21" src="https://github.com/user-attachments/assets/a99fc87f-ef98-49db-a430-c2977f4cab23" />
+<img width="1473" height="688" alt="Screenshot 2026-08-28 at 13 22 41" src="https://github.com/user-attachments/assets/56bacf90-569f-4186-9137-4bf45c571f13" />
+
+
+
 
 
 

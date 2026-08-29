@@ -1,4 +1,4 @@
-Full-stack developer and coding tutor based in London, with a foundation in JavaScript. Experience of building CRUD apps, authentication systems, and security-focused projects. I'm currently deepening my backend skills, learning Kafka and event-driven architecture as I work toward backend and data platform engineering.
+Full-stack developer and coding tutor based in London, with a foundation in JavaScript. Experience of building CRUD apps with authentication systems, and security-focused projects. I'm currently deepening my backend skills, learning Kafka and event-driven architecture as I work toward backend and data platform engineering.
 
 🔭 Currently learning: Kafka & event-streaming fundamentals
 

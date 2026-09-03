@@ -1,8 +1,8 @@
 Full-stack developer and coding tutor based in London, with a foundation in JavaScript. Experience of building CRUD apps with authentication systems, and security-focused projects. I'm currently deepening my backend skills, learning Kafka and event-driven architecture as I work toward backend and data platform engineering.
 
-🔭 Currently learning: Kafka & event-streaming fundamentals
+🔭 Currently learning: Kafka, event-streaming fundamentals and concurrency.
 
-💼 Looking for: Associate/Junior Backend Engineer roles where I can grow into data platform and event-driven systems work
+💼 Looking for: Associate/Junior Backend Engineer roles where I can grow into data platform and event-driven systems work.
 
 📫 Reach me: raihansharif502@gmail.com || https://www.linkedin.com/in/raihan-sharif-0b83685b/
 
